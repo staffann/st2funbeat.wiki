@@ -5,7 +5,7 @@ ST2Funbeat is a plugin that works with the well known training analysis software
 By using ST2Funbeat you avoid having to enter you data twice. Also data tracks from a HR monitor, GPS and/or foot pod will be exported so that they can be seen in funbeat.
 
 #Installation
-You must already have Sporttracks installed. Then download the desired release from the downloads page. Save the file to your harddrive, then double click it. That will install the plugin with Sporttracks.
+You must already have Sporttracks installed. Then download the desired release from the releases page. Save the file to your harddrive, then double click it. That will install the plugin with Sporttracks.
 
 #Getting started
 When you start ST, you will see a new ST2Funbeat page under Settings/Plugins. Navigate to that page and enter your username and passward for funbeat. You also have to map the categories in ST to funbeat categories. Save for logbook.
