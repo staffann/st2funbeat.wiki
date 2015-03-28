@@ -20,7 +20,7 @@ Fire up for web browser and go to <http://www.funbeat.se> or <http://www.funbeat
 Versions of ST2Funbeat for ST3 above 0.7.54 allows the user to enter extra information into Sporttracks. The information is used by funbeat and will therefore be exported, but it can also be used and analyzed within Sporttracks itself.
 The extra information is:
  * Intensity or Rate of Percieved Exertion according to the Borg scale.
- * Training Effect as defined by Suunto devices.
+ * Training Effect as defined Firstbeat in Suunto and newer Garmin devices.
  * Sets and Repetitions can be useful.
 
 The information can be entered from the daily activity view, the ST2Funbeat activity detail page.
